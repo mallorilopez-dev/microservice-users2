@@ -1,0 +1,2 @@
+ALTER TABLE user_table
+ALTER COLUMN birth_date DROP NOT NULL;

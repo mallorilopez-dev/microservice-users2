@@ -1,0 +1,32 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    #url: jdbc:postgresql://localhost:5440/ms-user
+    url: jdbc:postgresql://ms-users-db.c3ao886kqa0s.us-east-2.rds.amazonaws.com:5432/ms_user
+    #username: postgres
+    username: postgres
+    #password: postgres
+    password: postgres2025
+    #driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+appDescription: "Plaza de Comidas - ms-user"
+appVersion: "1.0.0"
+
+security:
+  jwt:
+    # Genera un secreto en Base64. Ejemplo (NO USES ESTE, GENERA EL TUYO):
+    # En Linux/Mac: openssl rand -base64 32
+    secret: "7ZrclFiaeUIdz6jSWJVBKRWMLz2bgnbY1RlEelutjZd"
+
+    # Tiempo de expiración. 3600 segundos = 1 hora
+    expiration-seconds: 36000
+
+logging:
+  level:
+    org.springframework.security: DEBUG
